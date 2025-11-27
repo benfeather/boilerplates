@@ -1,0 +1,36 @@
+{
+	// General configurations
+	// ----------------------------------------
+
+	"editor.codeActionsOnSave": {
+		"source.fixAll.biome": "always",
+		"source.fixAll.importSort": "always"
+	},
+
+	"editor.formatOnPaste": true,
+	"editor.formatOnSave": true,
+
+	"emmet.includeLanguages": {
+		"javascript": "javascriptreact",
+		"typescript": "typescriptreact"
+	},
+
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+
+	// Language-specific configurations
+	// ----------------------------------------
+
+	"[javascript][javascriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+
+	"[json][jsonc]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+
+	"[typescript][typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	}
+}

@@ -1,0 +1,33 @@
+{
+	// General configurations
+	// ----------------------------------------
+
+	"editor.codeActionsOnSave": {
+		"source.fixAll.biome": "always",
+		"source.fixAll.importSort": "always"
+	},
+
+	"editor.defaultFormatter": "biomejs.biome",
+	"editor.formatOnPaste": true,
+	"editor.formatOnSave": true,
+
+	"emmet.includeLanguages": {
+		"vue": "html"
+	},
+
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+
+	// Disable built-in formatters to avoid conflicts
+	"css.format.enable": false,
+	"html.format.enable": false,
+	"javascript.format.enable": false,
+	"typescript.format.enable": false,
+
+	// Plugin configurations
+	// ----------------------------------------
+
+	"i18n-ally.displayLanguage": "en-NZ",
+	"i18n-ally.localesPaths": ["apps/web/i18n/locales"]
+}

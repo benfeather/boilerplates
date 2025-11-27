@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@source "../components/**/*.{ts,tsx}";
+
+@theme {
+	/* --animate-*: initial;
+	--blur-*: initial;
+	--breakpoint-*: initial;
+	--color-*: initial;
+	--container-*: initial;
+	--default-*: initial;
+	--drop-shadow-*: initial;
+	--ease-*: initial;
+	--font-*: initial;
+	--font-weight-*: initial;
+	--inset-shadow-*: initial;
+	--leading-*: initial;
+	--perspective-*: initial;
+	--radius-*: initial;
+	--shadow-*: initial;
+	--spacing-*: initial;
+	--text-*: initial;
+	--tracking-*: initial; */
+}

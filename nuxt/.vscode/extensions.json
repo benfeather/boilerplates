@@ -1,0 +1,12 @@
+{
+	"recommendations": [
+		"biomejs.biome",
+		"bradlc.vscode-tailwindcss",
+		"vue.volar",
+		"lokalise.i18n-ally",
+		"editorconfig.editorconfig",
+		"antfu.iconify",
+		"streetsidesoftware.code-spell-checker",
+		"streetsidesoftware.code-spell-checker-australian-english"
+	]
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* UI Styles */
+@import "@workspace/ui/styles/theme.css";
+@import "@workspace/ui/styles/global.css";

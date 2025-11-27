@@ -1,0 +1,14 @@
+{
+	"name": "@workspace/web",
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build"
+	},
+	"dependencies": {
+		"@workspace/config": "*",
+		"@workspace/db": "*",
+		"@workspace/ui": "*"
+	}
+}
